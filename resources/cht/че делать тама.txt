@@ -1,0 +1,40 @@
+Зайти в git
+
+1. Скачать Happ или outline или proxySwitchOmega туда вставить ключи - 
+
+1. установка notepad ++
+
+1. установка пайтона
+
+2. установка PyCharm (выбирать "Add bin folder to the PATH") ("Add Open Folder as Project")
+
+3. установка
+в CMD писать: python main.py     pip install pandas openpyxl - (это еще писать в PyCharm в терминале)
+
+4. в терминале PyCharm писать - python
+python
+import sqlite3
+conn = sqlite3.connect("data/database.db")
+with open("data/database_dump.sql", "r", encoding="utf-8") as f:
+    conn.executescript(f.read())
+conn.commit()
+conn.close()
+print("База успешно создана!")
+пробел по пустому место
+exit()
+
+5. Все работает (найс)
+
+6. Что и куда грузить
+Создаем папку BuildingMaterialsShop
+внутри создаем папку resources и data (в data создаем папку images)
+в саму папку BuildingMaterialsShop кидаем db_manager, import_from_excel, main
+в папку resources кидаем: 2g3280, 3L7RCZ, 3xBOTN, BPV4MM, F89RB, icon, icon, JVL42J, MIO8YV, picture, PMEZMH, S72AM3, UER2QD (это все jpg), icon (ICO формат), Tovar, user_import, Заказ_import, Пункты выдачи_import
+в папку data кидаем: database_dump.sql
+
+Что и куда сдавать
+1 Модуль - Er_Diagram.pdf, database_dump.sql
+
+2 Модуль - BlockDiagram.pdf, Отчет_Наумкин.docx
+
+3 Модуль - main.py, db_manager.py, import_from_excel.py
